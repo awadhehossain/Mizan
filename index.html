@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B1B2B" />
+    <meta name="description" content="Mizan — privately track your good and bad deeds, set goals and reflect with reports." />
+    <title>Mizan — Good & Bad Deeds Tracker</title>
+    <script>
+      // Apply the saved theme before React loads, so there is no flash of the wrong theme.
+      try {
+        var t = localStorage.getItem('mizan-theme');
+        if (t === 'light') document.documentElement.classList.remove('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Mizan needs JavaScript enabled to run.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

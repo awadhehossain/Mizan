@@ -1,0 +1,159 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode: <html class="dark"> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Mizan palette */
+  --color-navy-950: #06111c;
+  --color-navy-900: #0b1b2b;
+  --color-navy-800: #112538;
+  --color-navy-700: #1a3450;
+  --color-navy-600: #27476a;
+
+  --color-jade-700: #0b5640;
+  --color-jade-600: #0f6b4f;
+  --color-jade-500: #148a66;
+  --color-jade-400: #2bae85;
+  --color-jade-300: #6fd1ae;
+
+  --color-gold-600: #b8932a;
+  --color-gold-500: #d4af37;
+  --color-gold-400: #e2c45f;
+  --color-gold-300: #eed68c;
+
+  --color-ivory-50: #fdfbf5;
+  --color-ivory-100: #f8f4e8;
+  --color-ivory-200: #efe7d2;
+  --color-ivory-300: #e2d6b8;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Reem Kufi', 'Inter', ui-sans-serif, sans-serif;
+  --font-arabic: 'Amiri', 'Scheherazade New', serif;
+
+  --animate-drift: drift 90s linear infinite;
+  --animate-shimmer: shimmer 6s ease-in-out infinite;
+
+  @keyframes drift {
+    from {
+      transform: translate3d(0, 0, 0);
+    }
+    to {
+      transform: translate3d(-120px, -120px, 0);
+    }
+  }
+  @keyframes shimmer {
+    0%,
+    100% {
+      opacity: 0.55;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply min-h-screen bg-ivory-100 font-sans text-navy-900 antialiased dark:bg-navy-900 dark:text-ivory-100;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-gold-500;
+  }
+  .arabic {
+    font-family: var(--font-arabic);
+  }
+}
+
+@layer components {
+  /* Mihrab-style arched card: the top corners form one wide arch. */
+  .arch-card {
+    @apply relative rounded-2xl border border-gold-500/30 bg-ivory-50/80 p-5 pt-9 shadow-sm backdrop-blur-sm dark:border-gold-500/25 dark:bg-navy-800/70;
+    border-top-left-radius: 50% 2.6rem;
+    border-top-right-radius: 50% 2.6rem;
+  }
+  .plain-card {
+    @apply rounded-2xl border border-gold-500/25 bg-ivory-50/80 p-5 shadow-sm backdrop-blur-sm dark:bg-navy-800/70;
+  }
+
+  /* Shared button base. (Tailwind v4 can't @apply one component class inside another,
+     so every variant is listed here instead.) Utilities in markup still override these. */
+  .btn,
+  .btn-primary,
+  .btn-good,
+  .btn-bad,
+  .btn-ghost,
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-gold-500 text-navy-900 hover:bg-gold-400;
+  }
+  .btn-good {
+    @apply bg-jade-600 text-ivory-50 hover:bg-jade-500;
+  }
+  .btn-bad {
+    @apply bg-rose-700 text-ivory-50 hover:bg-rose-600;
+  }
+  .btn-ghost {
+    @apply border border-gold-500/40 text-navy-800 hover:bg-gold-500/10 dark:text-ivory-100;
+  }
+  .btn-danger {
+    @apply border border-rose-500/60 text-rose-700 hover:bg-rose-500/10 dark:text-rose-300;
+  }
+  .icon-btn {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded-lg text-navy-700 transition hover:bg-gold-500/15 dark:text-ivory-200;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-navy-900/15 bg-white/80 px-3 py-2.5 text-sm text-navy-900 placeholder:text-navy-900/40 focus:border-gold-500 focus:outline-none dark:border-ivory-100/15 dark:bg-navy-950/60 dark:text-ivory-100 dark:placeholder:text-ivory-100/35;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-semibold tracking-wide text-navy-700 uppercase dark:text-ivory-300;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm transition;
+  }
+  .muted {
+    @apply text-navy-700/70 dark:text-ivory-200/65;
+  }
+  .heading {
+    @apply font-display text-navy-900 dark:text-gold-300;
+  }
+}
+
+/* Reduced motion: stop decorative animation everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Print-friendly reports */
+@media print {
+  body {
+    background: #fff !important;
+    color: #0b1b2b !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .arch-card,
+  .plain-card {
+    background: #fff !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+    backdrop-filter: none !important;
+  }
+}
