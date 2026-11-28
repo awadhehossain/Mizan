@@ -2,6 +2,17 @@
 
 > *Weigh your days. Grow your good.*
 
+### 🔗 Live demo: **[mizan-ochre-nu.vercel.app](https://mizan-ochre-nu.vercel.app)**
+
+[![Live on Vercel](https://img.shields.io/badge/Live_demo-mizan--ochre--nu.vercel.app-0F6B4F?style=for-the-badge&logo=vercel&logoColor=white)](https://mizan-ochre-nu.vercel.app)
+
+![React](https://img.shields.io/badge/React_19-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-0F172A?style=flat&logo=tailwindcss&logoColor=38BDF8)
+![Tests](https://img.shields.io/badge/tests-59_passing-2bae85?style=flat)
+
 Mizan (“the scale”) is a private web app for tracking your everyday **good and bad deeds**. Set daily, weekly, monthly or yearly goals, watch a **3D emoji face** brighten as your good grows (and sadden when bad deeds pile up), and reflect with **reports** you can export to PDF or CSV. The interface has a modern **Islamic theme**: geometric star patterns, mihrab-arch cards, lanterns, Bismillah and Hijri dates.
 
 ![Dashboard](docs/screenshots/dashboard.png)
@@ -139,6 +150,8 @@ git push -u origin feat/bangla-language
 ```
 
 ## 4. Deploy on Vercel
+
+> This project is deployed at **https://mizan-ochre-nu.vercel.app** — every push to `main` redeploys it automatically. The steps below are for setting up your own copy.
 
 1. **[vercel.com/new](https://vercel.com/new)** → *Import Git Repository* → choose `mizan`. Vercel detects **Vite** (`npm run build`, output `dist`).
 2. Expand **Environment Variables** and add the same six `VITE_FIREBASE_*` keys from your `.env` (for Production, Preview and Development).
