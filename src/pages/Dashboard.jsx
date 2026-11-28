@@ -92,7 +92,7 @@ export default function Dashboard() {
         </div>
       ) : null}
 
-      <QuoteCard today={today} />
+      <QuoteCard today={today} moodId={mood.state.id} />
 
       <div className="grid gap-6 lg:grid-cols-5">
         <div className="lg:col-span-2">
