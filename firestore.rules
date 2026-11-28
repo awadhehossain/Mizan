@@ -1,0 +1,109 @@
+rules_version = '2';
+
+// Mizan security rules.
+// Every user can read and write ONLY their own users/{uid} tree, and every write is validated.
+// Nothing is public: there are no shared or social collections.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- helpers ----------
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+    function str(s, minLen, maxLen) {
+      return s is string && s.size() >= minLen && s.size() <= maxLen;
+    }
+    function validType(t) {
+      return t in ['good', 'bad'];
+    }
+    function validPoints(p) {
+      return p is int && p >= 1 && p <= 5;
+    }
+    function validDateKey(k) {
+      return k is string && k.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+    function validPeriod(p) {
+      return p in ['daily', 'weekly', 'monthly', 'yearly'];
+    }
+    function validSettings(s) {
+      return s is map
+        && s.keys().hasAll(['theme', 'weekStart', 'timezone', 'faceDrivenBy'])
+        && s.keys().hasOnly(['theme', 'weekStart', 'timezone', 'faceDrivenBy'])
+        && s.theme in ['dark', 'light']
+        && s.weekStart in [0, 1, 6]
+        && str(s.timezone, 1, 64)
+        && validPeriod(s.faceDrivenBy);
+    }
+    function validProfile(d) {
+      return d.keys().hasAll(['displayName', 'email', 'photoURL', 'createdAt', 'settings', 'categories'])
+        && d.keys().hasOnly(['displayName', 'email', 'photoURL', 'createdAt', 'settings', 'categories'])
+        && str(d.displayName, 0, 100)
+        && str(d.email, 0, 200)
+        && str(d.photoURL, 0, 2000)
+        && d.createdAt is timestamp
+        && validSettings(d.settings)
+        && d.categories is list && d.categories.size() <= 40;
+    }
+    function validDeed(d) {
+      return d.keys().hasAll(['type', 'title', 'category', 'points', 'note', 'dateKey', 'createdAt', 'updatedAt'])
+        && d.keys().hasOnly(['type', 'title', 'category', 'points', 'note', 'dateKey', 'createdAt', 'updatedAt'])
+        && validType(d.type)
+        && str(d.title, 1, 100)
+        && str(d.category, 1, 40)
+        && validPoints(d.points)
+        && str(d.note, 0, 500)
+        && validDateKey(d.dateKey)
+        && d.createdAt is timestamp
+        && d.updatedAt is timestamp;
+    }
+    function validGoal(d, goalId) {
+      return d.keys().hasAll(['period', 'targetGood', 'badLimit', 'active', 'createdAt'])
+        && d.keys().hasOnly(['period', 'targetGood', 'badLimit', 'active', 'createdAt'])
+        && validPeriod(d.period)
+        && d.period == goalId                        // one goal per period: doc id == period
+        && d.targetGood is int && d.targetGood >= 1 && d.targetGood <= 100000
+        && d.badLimit is int && d.badLimit >= 0 && d.badLimit <= 100000
+        && d.active is bool
+        && d.createdAt is timestamp;
+    }
+    function validPreset(d) {
+      return d.keys().hasAll(['type', 'title', 'category', 'points'])
+        && d.keys().hasOnly(['type', 'title', 'category', 'points'])
+        && validType(d.type)
+        && str(d.title, 1, 100)
+        && str(d.category, 1, 40)
+        && validPoints(d.points);
+    }
+
+    // createdAt is set once and can never be rewritten.
+    function keepsCreatedAt() {
+      return request.resource.data.createdAt == resource.data.createdAt;
+    }
+
+    // ---------- rules ----------
+    match /users/{uid} {
+      allow read, delete: if isOwner(uid);
+      allow create: if isOwner(uid) && validProfile(request.resource.data);
+      allow update: if isOwner(uid) && validProfile(request.resource.data) && keepsCreatedAt();
+
+      match /deeds/{deedId} {
+        allow read, delete: if isOwner(uid);
+        allow create: if isOwner(uid) && validDeed(request.resource.data);
+        allow update: if isOwner(uid) && validDeed(request.resource.data) && keepsCreatedAt();
+      }
+      match /goals/{goalId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid) && validGoal(request.resource.data, goalId);
+      }
+      match /presets/{presetId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid) && validPreset(request.resource.data);
+      }
+    }
+
+    // Deny everything else.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

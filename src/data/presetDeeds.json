@@ -1,0 +1,16 @@
+[
+  { "type": "good", "title": "Prayed on time", "category": "Worship", "points": 3 },
+  { "type": "good", "title": "Read Quran", "category": "Worship", "points": 2 },
+  { "type": "good", "title": "Morning & evening adhkar", "category": "Worship", "points": 1 },
+  { "type": "good", "title": "Helped parents", "category": "Family", "points": 3 },
+  { "type": "good", "title": "Gave charity", "category": "Charity", "points": 3 },
+  { "type": "good", "title": "Greeted with a smile", "category": "Character", "points": 1 },
+  { "type": "good", "title": "Controlled my anger", "category": "Character", "points": 2 },
+  { "type": "good", "title": "Learned something beneficial", "category": "Knowledge", "points": 2 },
+  { "type": "bad", "title": "Lied", "category": "Speech", "points": 3 },
+  { "type": "bad", "title": "Backbiting", "category": "Speech", "points": 4 },
+  { "type": "bad", "title": "Missed a prayer", "category": "Worship", "points": 5 },
+  { "type": "bad", "title": "Lost my temper", "category": "Character", "points": 2 },
+  { "type": "bad", "title": "Broke a promise", "category": "Character", "points": 3 },
+  { "type": "bad", "title": "Wasted time", "category": "Time", "points": 1 }
+]
