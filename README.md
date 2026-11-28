@@ -196,7 +196,7 @@ users/{uid}/presets/{id}   → type, title, category, points
 
 ## Customise
 
-- **Reminders:** `src/data/quotes.json` ships with placeholders on purpose. Add only **verified** Quran verses / hadith with their references — the app never generates religious text.
+- **Quran reminders:** `src/data/quotes.json` holds 14 verses about good and bad deeds (e.g. Al 'Imran 3:110, Az-Zalzalah 99:7–8, Hud 11:114, Al-An'am 6:160, Al-Anbiya 21:47). One shows per day; verses tagged `"theme": "hope"` (forgiveness and mercy) are shown when the mood face is sad. Arabic is the Tanzil Uthmani text (optional recitation/pause marks omitted for clean display); English is Marmaduke Pickthall's translation (1930, public domain). Each entry has `text`, `arabic`, `source`, `translation` and `theme` — add more only from a verified source, with the exact reference. The app never generates religious text.
 - **Default presets & categories:** `src/data/presetDeeds.json`, `DEFAULT_CATEGORIES` / `DEFAULT_GOALS` in `src/firebase/db.js` (used for new accounts).
 - **Colours & fonts:** the `@theme` block in `src/index.css` (navy `#0B1B2B`, emerald `#0F6B4F`, gold `#D4AF37`, ivory `#F8F4E8`).
 - **Mood thresholds:** `src/lib/mood.js` (update the tests too).
@@ -243,4 +243,3 @@ Manual checklist:
 ---
 
 Made with care. May it be a means of good. 🌙
-# Mizan
