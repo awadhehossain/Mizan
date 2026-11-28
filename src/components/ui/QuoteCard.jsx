@@ -34,13 +34,13 @@ export default function QuoteCard({ today, moodId }) {
   const placeholder = /^placeholder/i.test(q.text);
 
   return (
-    <figure className="plain-card relative overflow-hidden px-6 py-6 text-center">
+    <figure className="plain-card relative overflow-hidden px-6 pt-11 pb-6 text-center sm:px-14 sm:pt-6">
       <StarIcon className="absolute -top-6 -left-6 h-24 w-24 text-gold-500/10" />
       <StarIcon className="absolute -right-6 -bottom-6 h-24 w-24 text-gold-500/10" />
       <button
         type="button"
         onClick={() => setOffset((o) => o + 1)}
-        className="icon-btn no-print absolute top-2 right-2"
+        className="icon-btn no-print absolute top-2 right-2 z-10"
         aria-label="Show another verse"
         title="Another verse"
       >
