@@ -1,14 +1,100 @@
 [
   {
-    "text": "(১১০ كُنْتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ تَأْمُرُونَ بِالْمَعْرُوفِ وَتَنْهَوْنَ عَنِ الْمُنْكَرِ وَتُؤْمِنُونَ بِاللهِ، (آل عمران",
-    "source": "Surah name, chapter:verse — translation name"
+    "text": "Ye are the best community that hath been raised up for mankind. Ye enjoin right conduct and forbid indecency; and ye believe in Allah.",
+    "arabic": "كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ تَأْمُرُونَ بِٱلْمَعْرُوفِ وَتَنْهَوْنَ عَنِ ٱلْمُنكَرِ وَتُؤْمِنُونَ بِٱللَّهِ",
+    "source": "Surah Al 'Imran 3:110 (opening)",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "reminder"
   },
   {
-    "text": "Placeholder — add a verified hadith here.",
-    "source": "Collection & hadith number (e.g. Sahih al-Bukhari 0000)"
+    "text": "And whoso doeth good an atom's weight will see it then,\nAnd whoso doeth ill an atom's weight will see it then.",
+    "arabic": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ\nوَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
+    "source": "Surah Az-Zalzalah 99:7–8",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "reminder"
   },
   {
-    "text": "Placeholder — add another verified reminder here.",
-    "source": "Reference"
+    "text": "Establish worship at the two ends of the day and in some watches of the night. Lo! good deeds annul ill-deeds. This is reminder for the mindful.",
+    "arabic": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ وَزُلَفًا مِّنَ ٱلَّيْلِ إِنَّ ٱلْحَسَنَٰتِ يُذْهِبْنَ ٱلسَّيِّـَٔاتِ ذَٰلِكَ ذِكْرَىٰ لِلذَّٰكِرِينَ",
+    "source": "Surah Hud 11:114",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "hope"
+  },
+  {
+    "text": "Whoso bringeth a good deed will receive tenfold the like thereof, while whoso bringeth an ill-deed will be awarded but the like thereof; and they will not be wronged.",
+    "arabic": "مَن جَآءَ بِٱلْحَسَنَةِ فَلَهُ عَشْرُ أَمْثَالِهَا وَمَن جَآءَ بِٱلسَّيِّئَةِ فَلَا يُجْزَىٰٓ إِلَّا مِثْلَهَا وَهُمْ لَا يُظْلَمُونَ",
+    "source": "Surah Al-An'am 6:160",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "reminder"
+  },
+  {
+    "text": "And We set a just balance for the Day of Resurrection so that no soul is wronged in aught. Though it be of the weight of a grain of mustard seed, We bring it. And We suffice for reckoners.",
+    "arabic": "وَنَضَعُ ٱلْمَوَٰزِينَ ٱلْقِسْطَ لِيَوْمِ ٱلْقِيَٰمَةِ فَلَا تُظْلَمُ نَفْسٌ شَيْـًٔا وَإِن كَانَ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ أَتَيْنَا بِهَا وَكَفَىٰ بِنَا حَٰسِبِينَ",
+    "source": "Surah Al-Anbiya 21:47",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "reminder"
+  },
+  {
+    "text": "Whoso doeth right it is for his soul, and whoso doeth wrong it is against it. And thy Lord is not at all a tyrant to His slaves.",
+    "arabic": "مَّنْ عَمِلَ صَٰلِحًا فَلِنَفْسِهِ وَمَنْ أَسَآءَ فَعَلَيْهَا وَمَا رَبُّكَ بِظَلَّٰمٍ لِّلْعَبِيدِ",
+    "source": "Surah Fussilat 41:46",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "reminder"
+  },
+  {
+    "text": "Save him who repenteth and believeth and doth righteous work; as for such, Allah will change their evil deeds to good deeds. Allah is ever Forgiving, Merciful.",
+    "arabic": "إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلًا صَٰلِحًا فَأُولَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمْ حَسَنَٰتٍ وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًا",
+    "source": "Surah Al-Furqan 25:70",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "hope"
+  },
+  {
+    "text": "Say: O My slaves who have been prodigal to their own hurt! Despair not of the mercy of Allah, Who forgiveth all sins. Lo! He is the Forgiving, the Merciful.",
+    "arabic": "قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ ٱللَّهِ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا إِنَّهُ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+    "source": "Surah Az-Zumar 39:53",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "hope"
+  },
+  {
+    "text": "Whosoever doeth right, whether male or female, and is a believer, him verily we shall quicken with good life, and We shall pay them a recompense in proportion to the best of what they used to do.",
+    "arabic": "مَنْ عَمِلَ صَٰلِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُ حَيَوٰةً طَيِّبَةً وَلَنَجْزِيَنَّهُمْ أَجْرَهُم بِأَحْسَنِ مَا كَانُوا يَعْمَلُونَ",
+    "source": "Surah An-Nahl 16:97",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "reminder"
+  },
+  {
+    "text": "Those who spend (of that which Allah hath given them) in ease and in adversity, those who control their wrath and are forgiving toward mankind; Allah loveth the good;",
+    "arabic": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+    "source": "Surah Al 'Imran 3:134",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "reminder"
+  },
+  {
+    "text": "Establish worship, and pay the poor-due; and whatever of good ye send before (you) for your souls, ye will find it with Allah. Lo! Allah is Seer of what ye do.",
+    "arabic": "وَأَقِيمُوا ٱلصَّلَوٰةَ وَءَاتُوا ٱلزَّكَوٰةَ وَمَا تُقَدِّمُوا لِأَنفُسِكُم مِّنْ خَيْرٍ تَجِدُوهُ عِندَ ٱللَّهِ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ",
+    "source": "Surah Al-Baqarah 2:110",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "reminder"
+  },
+  {
+    "text": "Then, as for him whose scales are heavy (with good works),\nHe will live a pleasant life.",
+    "arabic": "فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُ\nفَهُوَ فِى عِيشَةٍ رَّاضِيَةٍ",
+    "source": "Surah Al-Qari'ah 101:6–7",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "reminder"
+  },
+  {
+    "text": "Lo! Allah wrongeth not even of the weight of an ant; and if there is a good deed, He will double it and will give (the doer) from His presence an immense reward.",
+    "arabic": "إِنَّ ٱللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ وَإِن تَكُ حَسَنَةً يُضَٰعِفْهَا وَيُؤْتِ مِن لَّدُنْهُ أَجْرًا عَظِيمًا",
+    "source": "Surah An-Nisa 4:40",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "hope"
+  },
+  {
+    "text": "Yet whoso doeth evil or wrongeth his own soul, then seeketh pardon of Allah, will find Allah Forgiving, Merciful.",
+    "arabic": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًا رَّحِيمًا",
+    "source": "Surah An-Nisa 4:110",
+    "translation": "Marmaduke Pickthall (1930)",
+    "theme": "hope"
   }
 ]
